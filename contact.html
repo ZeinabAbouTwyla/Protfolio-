@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بزينب أبوطويلة خليفة - .NET Developer</title>
+    <meta name="description" content="تواصل مع زينب أبوطويلة خليفة، مطورة .NET محترفة">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="binary-bg" id="binaryBackground"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-i18n="logo">زينب أبوطويلة خليفة</a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-page="home" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about" data-i18n="nav.about">عنّي</a></li>
+                <li><a href="skills.html" class="nav-link" data-page="skills" data-i18n="nav.skills">المهارات</a></li>
+                <li><a href="projects.html" class="nav-link" data-page="projects" data-i18n="nav.projects">المشاريع</a></li>
+                <li><a href="experience.html" class="nav-link" data-page="experience" data-i18n="nav.experience">الخبرات</a></li>
+                <li><a href="contact.html" class="nav-link active" data-page="contact" data-i18n="nav.contact">اتصل بي</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle">English</button>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-left">
+                <h1 data-i18n="contact.title">لنتواصل</h1>
+                <p data-i18n="contact.description">دائماً مهتمة بسماع فرص جديدة ومشاريع مثيرة.</p>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4 data-i18n="contact.email">البريد الإلكتروني</h4>
+                        <p>zeinab.khalifa@email.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4 data-i18n="contact.phone">الهاتف</h4>
+                        <p>+٢٠ ١٢٣ ٤٥٦ ٧٨٩٠</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4 data-i18n="contact.location">الموقع</h4>
+                        <p data-i18n="contact.locationText">القاهرة، مصر</p>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" target="_blank"><i class="fab fa-dev"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form" data-aos="fade-right">
+                <form id="contactForm">
+                    <h3 data-i18n="contact.sendMessage">أرسل رسالة</h3>
+                    
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder=" " required>
+                        <label for="name" data-i18n="contact.name">الاسم</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email" data-i18n="contact.emailPlaceholder">البريد الإلكتروني</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder=" ">
+                        <label for="subject" data-i18n="contact.subject">الموضوع</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder=" " required></textarea>
+                        <label for="message" data-i18n="contact.message">رسالتك</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" data-i18n="contact.send">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p data-i18n="footer">© ٢٠٢٤ زينب أبوطويلة خليفة. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="js/translations.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

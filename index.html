@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زينب أبوطويلة خليفة - مطورة .NET كاملة</title>
+    <meta name="description" content="بورتفوليو زينب أبوطويلة خليفة، مطورة .NET محترفة">
+    <meta name="keywords" content=".NET, Full Stack, C#, Azure, SQL Server">
+    <meta name="author" content="زينب أبوطويلة خليفة">
+    <meta name="hobies" content="عمل بورتفوليو , عمل بريزينتيشن, ملفات ورد "
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Binary Background Animation -->
+    <div class="binary-bg" id="binaryBackground"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-i18n="logo">زينب أبوطويلة خليفة</a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-page="home" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about" data-i18n="nav.about">عنّي</a></li>
+                <li><a href="skills.html" class="nav-link" data-page="skills" data-i18n="nav.skills">المهارات</a></li>
+                <li><a href="projects.html" class="nav-link" data-page="projects" data-i18n="nav.projects">المشاريع</a></li>
+                <li><a href="experience.html" class="nav-link" data-page="experience" data-i18n="nav.experience">الخبرات</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact" data-i18n="nav.contact">اتصل بي</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle">English</button>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page Content -->
+        <div class="hero">
+            <div class="floating-icons">
+                <i class="fab fa-microsoft floating-icon" style="top: 20%; right: 10%;"></i>
+                <i class="fas fa-code floating-icon" style="top: 60%; left: 15%;"></i>
+                <i class="fas fa-database floating-icon" style="top: 30%; left: 20%;"></i>
+                <i class="fab fa-js floating-icon" style="bottom: 30%; right: 15%;"></i>
+                <i class="fab fa-react floating-icon" style="bottom: 50%; left: 25%;"></i>
+                <i class="fab fa-html5 floating-icon" style="top: 70%; right: 20%;"></i>
+                <i class="fab fa-css3-alt floating-icon" style="bottom: 40%; left: 10%;"></i>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text" data-aos="fade-left">
+                    <h1 class="hero-name" data-i18n="home.name">زينب أبوطويلة خليفة</h1>
+                    <div class="hero-subtitle">
+                        <span class="typed-text"></span>
+                    </div>
+                    <p class="hero-bio" data-i18n="home.bio">مطورة .NET كاملة الخبرات مع أكثر من سنتان في بناء تطبيقات المؤسسات القابلة للتطوير. شغوفة بالكود النظيف وهندسة الخدمات المصغرة والحلول السحابية.</p>
+                    <div class="cta-buttons">
+                        <a href="projects.html" class="btn btn-primary" data-i18n="home.viewProjects">عرض المشاريع</a>
+                        <a href="contact.html" class="btn btn-secondary" data-i18n="home.contactMe">اتصل بي</a>
+                        <button class="btn btn-secondary" id="downloadCV">
+                            <i class="fas fa-download"></i> <span data-i18n="home.cv">السيرة الذاتية</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-image" data-aos="fade-right">
+                    <div class="profile-image-container">
+                        <div class="profile-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                             alt="زينب" 
+                             class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-i18n="footer">© ٢٠٢٤ زينب أبوطويلة خليفة. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- Scripts -->
+   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="js/translations.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
